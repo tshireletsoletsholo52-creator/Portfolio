@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Projects — Tshireletso Letsholo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="nav-logo">TL<span>.</span></a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" onclick="toggleMenu()">☰</button>
+  </nav>
+
+  <main class="page-main">
+    <section class="page-section">
+      <div class="reveal">
+        <p class="section-label">// 03 — Projects</p>
+        <h2 class="section-title">Things I've Built</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- PROJECT 1 — Athletics Aspire -->
+        <div class="project-card reveal">
+          <div class="project-num">PROJECT_01</div>
+          <div class="project-name">Athletics Aspire</div>
+          <div class="project-dates"> 📅 In Progress</div>
+          <p class="project-desc">
+                 This is a website I am building for Aspire Athletics Club, a local sports club. It features information about the club,
+         its activities, and how to join. Built with HTML, CSS, and Node.js for backend functionality.
+          </p>
+          <div class="project-tags">
+            <span class="project-tag">HTML</span>
+            <span class="project-tag">CSS</span>
+            <span class="project-tag">JavaScript</span>
+            <span class="project-tag">Node.js</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Tshireletso24/Aspire-Athletics-Club.git" class="project-link">⎋ GitHub</a>
+            <a href="https://aspire-athletics-club.netlify.app/" class="project-link">↗ Live Demo</a>
+          </div>
+        </div>
+
+        <!-- COMING SOON -->
+        <div class="project-card coming-soon reveal">
+          <div class="project-num">PROJECT_02</div>
+          <div class="project-name"></div>
+                <div class="project-dates">📅 TBD</div>
+          <p class="project-desc">
+           A React web app coming soon — stay tuned.
+          </p>
+          <div class="project-tags">
+            <span class="project-tag">C#</span>
+            <span class="project-tag">JavaScript</span>
+            <span class="project-tag">React</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+<footer>
+  <span>© 2025 Tshireletso Letsholo</span>
+  
+</footer>
+  <script src="main.js"></script>
+</body>
+</html>
