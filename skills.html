@@ -4,21 +4,27 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Skills — Tshireletso Letsholo</title>
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <meta name="description" content="Skills and tools used by Tshireletso Letsholo: HTML, CSS, JavaScript, C#, Java, Git and more."/>
+  <meta name="theme-color" content="#080b10"/>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2712%27 fill=%27%23080b10%27/%3E%3Ctext x=%2732%27 y=%2742%27 font-size=%2728%27 font-weight=%27800%27 text-anchor=%27middle%27 fill=%27%2300e5ff%27 font-family=%27sans-serif%27%3ETL%3C/text%3E%3C/svg%3E"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="style.css"/>
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
 <body>
 
   <nav>
     <a href="index.html" class="nav-logo">TL<span>.</span></a>
-    <ul>
+    <ul id="nav-links">
       <li><a href="index.html">Home</a></li>
       <li><a href="about.html">About</a></li>
-      <li><a href="skills.html" class="active">Skills</a></li>
+      <li><a href="skills.html" class="active" aria-current="page">Skills</a></li>
       <li><a href="projects.html">Projects</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
-    <button class="nav-toggle" onclick="toggleMenu()">☰</button>
+    <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">☰</button>
   </nav>
 
   <main class="page-main">
@@ -31,31 +37,42 @@
 
       <!-- Frontend -->
       <div class="skill-group reveal">
-        <h3 class="skill-group-title"><span class="accent">></span> Frontend</h3>
+        <h3 class="skill-group-title"><span class="accent">&gt;</span> Frontend</h3>
         <div class="skills-grid">
           <div class="skill-tag"><span class="dot"></span>HTML5</div>
           <div class="skill-tag"><span class="dot"></span>CSS3</div>
           <div class="skill-tag"><span class="dot"></span>JavaScript</div>
           <div class="skill-tag"><span class="dot"></span>Flexbox &amp; Grid</div>
           <div class="skill-tag"><span class="dot"></span>Responsive Design</div>
-          <div class="skill-tag"><span class="dot"></span>React <span class="tag-note">(learning)</span></div>
+        </div>
+      </div>
+
+      <!-- Backend -->
+      <div class="skill-group reveal">
+        <h3 class="skill-group-title"><span class="accent">&gt;</span> Backend &amp; Databases</h3>
+        <div class="skills-grid">
+          <div class="skill-tag"><span class="dot"></span>Node.js</div>
+          <div class="skill-tag"><span class="dot"></span>Express</div>
+          <div class="skill-tag"><span class="dot"></span>Supabase (PostgreSQL)</div>
+          <div class="skill-tag"><span class="dot"></span>MySQL</div>
         </div>
       </div>
 
       <!-- Languages -->
       <div class="skill-group reveal">
-        <h3 class="skill-group-title"><span class="accent">></span> Languages</h3>
+        <h3 class="skill-group-title"><span class="accent">&gt;</span> Languages</h3>
         <div class="skills-grid">
           <div class="skill-tag"><span class="dot"></span>JavaScript</div>
           <div class="skill-tag"><span class="dot"></span>C#</div>
           <div class="skill-tag"><span class="dot"></span>Java</div>
+          <div class="skill-tag"><span class="dot"></span>PHP</div>
          
         </div>
       </div>
 
       <!-- Tools -->
       <div class="skill-group reveal">
-        <h3 class="skill-group-title"><span class="accent">></span> Tools &amp; Design</h3>
+        <h3 class="skill-group-title"><span class="accent">&gt;</span> Tools &amp; Design</h3>
         <div class="skills-grid">
           <div class="skill-tag"><span class="dot"></span>Git &amp; GitHub</div>
           <div class="skill-tag"><span class="dot"></span>VS Code</div>
@@ -67,7 +84,7 @@
 
       <!-- Currently Learning -->
       <div class="skill-group reveal">
-        <h3 class="skill-group-title"><span style="color:var(--green)">></span> Currently Learning</h3>
+        <h3 class="skill-group-title"><span style="color:var(--green)">&gt;</span> Currently Learning</h3>
         <div class="skills-grid">
           <div class="skill-tag learning"><span class="dot green"></span>React</div>
           <div class="skill-tag learning"><span class="dot green"></span>Tailwind CSS</div>
@@ -80,7 +97,7 @@
   </main>
 
 <footer>
-  <span>© 2025 Tshireletso Letsholo</span>
+  <span>© <span id="year">2026</span> Tshireletso Letsholo</span>
 </footer>
 
   <script src="main.js"></script>

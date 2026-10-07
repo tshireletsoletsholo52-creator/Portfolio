@@ -4,21 +4,27 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Projects — Tshireletso Letsholo</title>
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <meta name="description" content="Projects by Tshireletso Letsholo, including a sports club website, a cyber security chatbot and this portfolio."/>
+  <meta name="theme-color" content="#080b10"/>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2712%27 fill=%27%23080b10%27/%3E%3Ctext x=%2732%27 y=%2742%27 font-size=%2728%27 font-weight=%27800%27 text-anchor=%27middle%27 fill=%27%2300e5ff%27 font-family=%27sans-serif%27%3ETL%3C/text%3E%3C/svg%3E"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="style.css"/>
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
 <body>
 
   <nav>
     <a href="index.html" class="nav-logo">TL<span>.</span></a>
-    <ul>
+    <ul id="nav-links">
       <li><a href="index.html">Home</a></li>
       <li><a href="about.html">About</a></li>
       <li><a href="skills.html">Skills</a></li>
-      <li><a href="projects.html" class="active">Projects</a></li>
+      <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
-    <button class="nav-toggle" onclick="toggleMenu()">☰</button>
+    <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">☰</button>
   </nav>
 
   <main class="page-main">
@@ -31,64 +37,53 @@
 
       <div class="projects-grid">
 
-        <!-- PROJECT 1 — Athletics Aspire -->
+        <!-- PROJECT 01 — Aspire Athletics Club -->
         <div class="project-card reveal">
           <div class="project-num">PROJECT_01</div>
-          <div class="project-name">Athletics Aspire</div>
-          <div class="project-dates"> 📅 In Progress</div>
+          <div class="project-name">Aspire Athletics Club</div>
+          <div class="project-dates">📅 In Progress</div>
           <p class="project-desc">
-                 This is a website I am building for Aspire Athletics Club, a local sports club. It features information about the club,
-         its activities, and how to join. Built with HTML, CSS, and Node.js for backend functionality.
+            A website and member portal I'm building for a local athletics club. Public pages cover the club, its programs and events;
+            members can sign up and log in, and admins manage athletes, training programs and events from a role-based dashboard.
+            Built with a Node.js/Express backend and Supabase for authentication and data.
           </p>
           <div class="project-tags">
             <span class="project-tag">HTML</span>
             <span class="project-tag">CSS</span>
             <span class="project-tag">JavaScript</span>
             <span class="project-tag">Node.js</span>
+            <span class="project-tag">Express</span>
+            <span class="project-tag">Supabase</span>
           </div>
           <div class="project-links">
-            <a href="https://github.com/tshireletsoletsholo52-creator/AspireAthleticsClub" class="project-link">⎋ GitHub</a>
-            <a href="" class="project-link">↗ Live Demo</a>
+            <a href="https://github.com/tshireletsoletsholo52-creator/AspireAthleticsClub" class="project-link" target="_blank" rel="noopener noreferrer">⎋ GitHub</a>
           </div>
         </div>
 
-        <!-- COMING SOON -->
+        <!-- PROJECT 02 — Portfolio -->
         <div class="project-card reveal">
-          <div class="project-num">Project 02</div>
-          <div class="project-name">Cyber Security Chatbot</div>
-                <div class="project-dates">2026</div>
-          <p class="project-desc">
-           A chatbot designed to provide information and guidance on cyber security topics. It will be built using C# and integrated with a web interface for user interaction.
-          </p>
-          <div class="project-tags">
-          <span class="project-tag">C#</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/Tshireletso24/CyberSecurityChatBot" class="project-link">⎋ GitHub</a>
-            <a href="" class="project-link">↗ Live Demo</a>
-        </div>
-      </div>
-     <!-- Project 3 --> 
-       <div class="project-card reveal">
-          <div class="project-num">Project 02</div>
+          <div class="project-num">PROJECT_02</div>
           <div class="project-name">Portfolio Website</div>
-                <div class="project-dates">2025</div>
+          <div class="project-dates">2025</div>
           <p class="project-desc">
-           A responsive portfolio website to showcase my projects and skills. Built with HTML, CSS, and JavaScript.
+            A responsive portfolio website to showcase my projects and skills. Built with HTML, CSS, and JavaScript.
           </p>
           <div class="project-tags">
-          <span class="project-tag">HTML</span>
-          <span class="project-tag">CSS</span>
-          <span class="project-tag">JavaScript</span>
+            <span class="project-tag">HTML</span>
+            <span class="project-tag">CSS</span>
+            <span class="project-tag">JavaScript</span>
           </div>
           <div class="project-links">
-            <a href="https://github.com/tshireletsoletsholo52-creator/Portfolio" class="project-link">⎋ GitHub</a>
-            <a href="" class="project-link">↗ Live Demo</a>
+            <a href="https://github.com/tshireletsoletsholo52-creator/Portfolio" class="project-link" target="_blank" rel="noopener noreferrer">⎋ GitHub</a>
+          </div>
+        </div>
+
+      </div>
     </section>
   </main>
 
 <footer>
-  <span>© 2025 Tshireletso Letsholo</span>
+  <span>© <span id="year">2026</span> Tshireletso Letsholo</span>
   
 </footer>
   <script src="main.js"></script>

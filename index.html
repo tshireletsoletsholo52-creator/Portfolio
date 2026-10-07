@@ -1,23 +1,30 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Tshireletso Letsholo — Software Developer</title>
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <meta name="description" content="Portfolio of Tshireletso Letsholo, a Software Development student in Johannesburg building clean, fast websites and web apps."/>
+  <meta name="theme-color" content="#080b10"/>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2712%27 fill=%27%23080b10%27/%3E%3Ctext x=%2732%27 y=%2742%27 font-size=%2728%27 font-weight=%27800%27 text-anchor=%27middle%27 fill=%27%2300e5ff%27 font-family=%27sans-serif%27%3ETL%3C/text%3E%3C/svg%3E"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="style.css"/>
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
 <body>
  
   <nav>
     <a href="index.html" class="nav-logo">TL<span>.</span></a>
-    <ul>
-      <li><a href="index.html" class="active">Home</a></li>
+    <ul id="nav-links">
+      <li><a href="index.html" class="active" aria-current="page">Home</a></li>
       <li><a href="about.html">About</a></li>
       <li><a href="skills.html">Skills</a></li>
       <li><a href="projects.html">Projects</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
-    <button class="nav-toggle" onclick="toggleMenu()">☰</button>
+    <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">☰</button>
   </nav>
  
   <main>
@@ -50,32 +57,36 @@
     </section>
  
     <!-- Quick links strip -->
-    <section class="quick-links reveal">
-      <a href="about.html" class="quick-card">
-        <span class="qc-num">01</span>
-        <span class="qc-label">About Me</span>
-        <span class="qc-arrow">→</span>
-      </a>
-      <a href="skills.html" class="quick-card">
-        <span class="qc-num">02</span>
-        <span class="qc-label">Skills</span>
-        <span class="qc-arrow">→</span>
-      </a>
-      <a href="projects.html" class="quick-card">
-        <span class="qc-num">03</span>
-        <span class="qc-label">Projects</span>
-        <span class="qc-arrow">→</span>
-      </a>
-      <a href="contact.html" class="quick-card">
-        <span class="qc-num">04</span>
-        <span class="qc-label">Contact</span>
-        <span class="qc-arrow">→</span>
-      </a>
+    <section class="featured reveal">
+      <div class="featured-head">
+        <h2 class="featured-title">Selected work</h2>
+        <a href="projects.html" class="featured-all">See all projects</a>
+      </div>
+      <div class="featured-grid">
+        <a href="projects.html" class="featured-item">
+          <span class="featured-name">Aspire Athletics Club</span>
+          <span class="featured-desc">A website and member portal for a local athletics club, with sign-up, login and an admin dashboard for athletes, programs and events.</span>
+          <span class="project-tags">
+            <span class="project-tag">Node.js</span>
+            <span class="project-tag">Express</span>
+            <span class="project-tag">Supabase</span>
+          </span>
+        </a>
+        <a href="projects.html" class="featured-item">
+          <span class="featured-name">Portfolio Website</span>
+          <span class="featured-desc">The site you're on now: responsive, accessible and built with plain HTML, CSS and JavaScript.</span>
+          <span class="project-tags">
+            <span class="project-tag">HTML</span>
+            <span class="project-tag">CSS</span>
+            <span class="project-tag">JavaScript</span>
+          </span>
+        </a>
+      </div>
     </section>
   </main>
  
 <footer>
-  <span>© 2025 Tshireletso Letsholo</span>
+  <span>© <span id="year">2026</span> Tshireletso Letsholo</span>
 </footer>
   <script src="main.js"></script>
 </body>
